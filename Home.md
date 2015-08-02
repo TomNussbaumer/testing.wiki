@@ -10,4 +10,4 @@ As far as I can see now feature-wise it's more like a blog than a wiki ...
 
 ### Unknown page link behaviour test:
 
-[[somewhere]]
+[[somewhere over the rainbow]]
